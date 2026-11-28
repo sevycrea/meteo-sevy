@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:31:24+01:00",
+  "generated_at": "2026-11-28T22:46:06+01:00",
   "model_version": "2026-11-28T12:14:27+01:00",
   "model_type": "mos_station_correction",
   "training_days": 476,
@@ -117,12 +117,12 @@
         },
         "p2": {
           "name": "Après-midi (12h-20h)",
-          "temp_estimate": 6.8,
+          "temp_estimate": 6.7,
           "rain_risk": "low"
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 3.9,
+          "temp_estimate": 4.0,
           "rain_risk": "low"
         }
       }
