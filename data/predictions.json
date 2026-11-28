@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T17:15:56+01:00",
+  "generated_at": "2026-11-28T17:31:21+01:00",
   "model_version": "2026-11-28T12:14:27+01:00",
   "model_type": "mos_station_correction",
   "training_days": 476,
@@ -107,7 +107,7 @@
         "model": "icon_seamless",
         "temp_avg": 4.7,
         "temp_min": 3.1,
-        "temp_max": 7.9
+        "temp_max": 7.8
       },
       "periods": {
         "p1": {
