@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:46:33+01:00",
+  "generated_at": "2026-11-29T17:01:30+01:00",
   "model_version": "2026-11-29T12:20:23+01:00",
   "model_type": "mos_station_correction",
   "training_days": 477,
@@ -92,9 +92,9 @@
       "day_number": 2,
       "day_label": "Après-demain",
       "temperature": {
-        "predicted": 3.5,
-        "min_estimate": 1.9,
-        "max_estimate": 4.6
+        "predicted": 3.6,
+        "min_estimate": 2.4,
+        "max_estimate": 4.7
       },
       "rain": {
         "will_rain": false,
@@ -105,24 +105,24 @@
       "method": "corrigé par la station",
       "raw_nwp": {
         "model": "icon_seamless",
-        "temp_avg": 3.0,
-        "temp_min": 1.4,
-        "temp_max": 4.1
+        "temp_avg": 3.2,
+        "temp_min": 2.1,
+        "temp_max": 4.3
       },
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": 3.7,
+          "temp_estimate": 3.5,
           "rain_risk": "low"
         },
         "p2": {
           "name": "Après-midi (12h-20h)",
-          "temp_estimate": 4.1,
+          "temp_estimate": 4.2,
           "rain_risk": "low"
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 2.7,
+          "temp_estimate": 3.0,
           "rain_risk": "low"
         }
       }
