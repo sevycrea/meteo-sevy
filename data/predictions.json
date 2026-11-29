@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:45:54+01:00",
+  "generated_at": "2026-11-29T15:01:23+01:00",
   "model_version": "2026-11-29T12:20:23+01:00",
   "model_type": "mos_station_correction",
   "training_days": 477,
@@ -10,22 +10,22 @@
       "day_number": 0,
       "day_label": "Aujourd'hui",
       "temperature": {
-        "predicted": 1.6,
-        "min_estimate": -1.2,
-        "max_estimate": 4.1
+        "predicted": 1.5,
+        "min_estimate": -1.3,
+        "max_estimate": 3.9
       },
       "rain": {
         "will_rain": false,
-        "probability": 14
+        "probability": 16
       },
       "confidence": 96,
       "expected_error_c": 0.73,
       "method": "corrigé par la station",
       "raw_nwp": {
         "model": "icon_seamless",
-        "temp_avg": 1.1,
+        "temp_avg": 1.0,
         "temp_min": -1.0,
-        "temp_max": 2.8
+        "temp_max": 2.6
       },
       "periods": {
         "p1": {
@@ -35,12 +35,12 @@
         },
         "p2": {
           "name": "Après-midi (12h-20h)",
-          "temp_estimate": 3.4,
+          "temp_estimate": 3.3,
           "rain_risk": "low"
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 1.5,
+          "temp_estimate": 1.4,
           "rain_risk": "low"
         }
       }
@@ -52,26 +52,26 @@
       "day_label": "Demain",
       "temperature": {
         "predicted": 5.1,
-        "min_estimate": 3.1,
+        "min_estimate": 3.0,
         "max_estimate": 8.3
       },
       "rain": {
         "will_rain": false,
-        "probability": 10
+        "probability": 9
       },
       "confidence": 89,
       "expected_error_c": 0.96,
       "method": "corrigé par la station",
       "raw_nwp": {
         "model": "icon_seamless",
-        "temp_avg": 4.7,
-        "temp_min": 2.8,
-        "temp_max": 7.8
+        "temp_avg": 4.6,
+        "temp_min": 2.7,
+        "temp_max": 7.6
       },
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": 4.5,
+          "temp_estimate": 4.4,
           "rain_risk": "low"
         },
         "p2": {
