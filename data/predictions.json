@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:45:58+01:00",
+  "generated_at": "2026-11-29T10:01:34+01:00",
   "model_version": "2026-11-29T03:03:46+01:00",
   "model_type": "mos_station_correction",
   "training_days": 477,
@@ -11,36 +11,36 @@
       "day_label": "Aujourd'hui",
       "temperature": {
         "predicted": 1.6,
-        "min_estimate": -1.2,
+        "min_estimate": -1.1,
         "max_estimate": 4.0
       },
       "rain": {
         "will_rain": false,
-        "probability": 15
+        "probability": 11
       },
       "confidence": 96,
       "expected_error_c": 0.73,
       "method": "corrigé par la station",
       "raw_nwp": {
         "model": "icon_seamless",
-        "temp_avg": 1.2,
+        "temp_avg": 1.1,
         "temp_min": -1.0,
-        "temp_max": 3.1
+        "temp_max": 3.0
       },
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": -0.0,
+          "temp_estimate": 0.0,
           "rain_risk": "low"
         },
         "p2": {
           "name": "Après-midi (12h-20h)",
-          "temp_estimate": 3.4,
+          "temp_estimate": 3.3,
           "rain_risk": "low"
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 1.6,
+          "temp_estimate": 1.5,
           "rain_risk": "low"
         }
       }
@@ -53,11 +53,11 @@
       "temperature": {
         "predicted": 5.4,
         "min_estimate": 3.4,
-        "max_estimate": 8.0
+        "max_estimate": 7.9
       },
       "rain": {
         "will_rain": false,
-        "probability": 10
+        "probability": 12
       },
       "confidence": 89,
       "expected_error_c": 0.96,
@@ -65,13 +65,13 @@
       "raw_nwp": {
         "model": "icon_seamless",
         "temp_avg": 4.9,
-        "temp_min": 3.2,
+        "temp_min": 3.1,
         "temp_max": 7.3
       },
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": 4.4,
+          "temp_estimate": 4.5,
           "rain_risk": "low"
         },
         "p2": {
