@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:31:20+01:00",
+  "generated_at": "2026-11-29T22:46:00+01:00",
   "model_version": "2026-11-29T12:20:23+01:00",
   "model_type": "mos_station_correction",
   "training_days": 477,
@@ -92,8 +92,8 @@
       "day_number": 2,
       "day_label": "Après-demain",
       "temperature": {
-        "predicted": 4.1,
-        "min_estimate": 2.7,
+        "predicted": 4.0,
+        "min_estimate": 2.8,
         "max_estimate": 5.5
       },
       "rain": {
@@ -105,8 +105,8 @@
       "method": "corrigé par la station",
       "raw_nwp": {
         "model": "icon_seamless",
-        "temp_avg": 4.2,
-        "temp_min": 2.1,
+        "temp_avg": 4.3,
+        "temp_min": 2.5,
         "temp_max": 6.4
       },
       "periods": {
