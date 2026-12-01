@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:34:06+01:00",
+  "generated_at": "2026-12-01T10:46:13+01:00",
   "model_version": "2026-12-01T03:01:41+01:00",
   "model_type": "mos_station_correction",
   "training_days": 479,
@@ -11,8 +11,8 @@
       "day_label": "Aujourd'hui",
       "temperature": {
         "predicted": 5.7,
-        "min_estimate": 3.5,
-        "max_estimate": 7.4
+        "min_estimate": 3.6,
+        "max_estimate": 7.3
       },
       "rain": {
         "will_rain": false,
@@ -30,7 +30,7 @@
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": 5.6,
+          "temp_estimate": 5.7,
           "rain_risk": "low"
         },
         "p2": {
@@ -40,7 +40,7 @@
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 4.9,
+          "temp_estimate": 5.0,
           "rain_risk": "low"
         }
       }
@@ -71,7 +71,7 @@
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": 2.0,
+          "temp_estimate": 1.9,
           "rain_risk": "low"
         },
         "p2": {
@@ -92,13 +92,13 @@
       "day_number": 2,
       "day_label": "Après-demain",
       "temperature": {
-        "predicted": 4.3,
+        "predicted": 4.2,
         "min_estimate": 2.2,
-        "max_estimate": 6.2
+        "max_estimate": 6.0
       },
       "rain": {
         "will_rain": false,
-        "probability": 6
+        "probability": 5
       },
       "confidence": 86,
       "expected_error_c": 1.07,
@@ -112,17 +112,17 @@
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": 3.6,
+          "temp_estimate": 3.5,
           "rain_risk": "low"
         },
         "p2": {
           "name": "Après-midi (12h-20h)",
-          "temp_estimate": 5.8,
+          "temp_estimate": 5.6,
           "rain_risk": "low"
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 3.6,
+          "temp_estimate": 3.4,
           "rain_risk": "low"
         }
       }
