@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:46:06+01:00",
+  "generated_at": "2026-12-02T09:02:41+01:00",
   "model_version": "2026-12-02T03:03:45+01:00",
   "model_type": "mos_station_correction",
   "training_days": 480,
@@ -10,8 +10,8 @@
       "day_number": 0,
       "day_label": "Aujourd'hui",
       "temperature": {
-        "predicted": 4.0,
-        "min_estimate": 2.2,
+        "predicted": 4.2,
+        "min_estimate": 1.8,
         "max_estimate": 6.4
       },
       "rain": {
@@ -23,24 +23,24 @@
       "method": "corrigé par la station",
       "raw_nwp": {
         "model": "icon_seamless",
-        "temp_avg": 3.3,
-        "temp_min": 2.0,
-        "temp_max": 5.1
+        "temp_avg": 3.2,
+        "temp_min": 1.0,
+        "temp_max": 5.2
       },
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": 3.1,
+          "temp_estimate": 3.6,
           "rain_risk": "low"
         },
         "p2": {
           "name": "Après-midi (12h-20h)",
-          "temp_estimate": 5.2,
+          "temp_estimate": 5.4,
           "rain_risk": "low"
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 3.4,
+          "temp_estimate": 3.7,
           "rain_risk": "low"
         }
       }
@@ -51,8 +51,8 @@
       "day_number": 1,
       "day_label": "Demain",
       "temperature": {
-        "predicted": 2.7,
-        "min_estimate": 1.4,
+        "predicted": 2.6,
+        "min_estimate": 1.5,
         "max_estimate": 4.5
       },
       "rain": {
@@ -64,14 +64,14 @@
       "method": "corrigé par la station",
       "raw_nwp": {
         "model": "icon_seamless",
-        "temp_avg": 2.0,
+        "temp_avg": 1.9,
         "temp_min": 1.1,
         "temp_max": 3.5
       },
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": 1.8,
+          "temp_estimate": 2.0,
           "rain_risk": "low"
         },
         "p2": {
@@ -81,7 +81,7 @@
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 2.2,
+          "temp_estimate": 1.9,
           "rain_risk": "low"
         }
       }
@@ -92,9 +92,9 @@
       "day_number": 2,
       "day_label": "Après-demain",
       "temperature": {
-        "predicted": 1.6,
-        "min_estimate": 0.2,
-        "max_estimate": 3.4
+        "predicted": 1.7,
+        "min_estimate": 0.3,
+        "max_estimate": 3.5
       },
       "rain": {
         "will_rain": false,
@@ -112,17 +112,17 @@
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": 1.1,
+          "temp_estimate": 1.2,
           "rain_risk": "low"
         },
         "p2": {
           "name": "Après-midi (12h-20h)",
-          "temp_estimate": 2.5,
+          "temp_estimate": 2.6,
           "rain_risk": "low"
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 1.0,
+          "temp_estimate": 1.1,
           "rain_risk": "low"
         }
       }
