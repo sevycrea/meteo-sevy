@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:46:07+01:00",
+  "generated_at": "2026-12-02T16:01:33+01:00",
   "model_version": "2026-12-02T03:03:45+01:00",
   "model_type": "mos_station_correction",
   "training_days": 480,
@@ -11,8 +11,8 @@
       "day_label": "Aujourd'hui",
       "temperature": {
         "predicted": 3.8,
-        "min_estimate": 1.9,
-        "max_estimate": 6.0
+        "min_estimate": 1.6,
+        "max_estimate": 6.2
       },
       "rain": {
         "will_rain": false,
@@ -24,7 +24,7 @@
       "raw_nwp": {
         "model": "icon_seamless",
         "temp_avg": 3.2,
-        "temp_min": 1.4,
+        "temp_min": 1.2,
         "temp_max": 5.3
       },
       "periods": {
@@ -35,12 +35,12 @@
         },
         "p2": {
           "name": "Après-midi (12h-20h)",
-          "temp_estimate": 4.8,
+          "temp_estimate": 5.0,
           "rain_risk": "low"
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 3.3,
+          "temp_estimate": 3.2,
           "rain_risk": "low"
         }
       }
@@ -57,16 +57,16 @@
       },
       "rain": {
         "will_rain": false,
-        "probability": 4
+        "probability": 5
       },
       "confidence": 89,
       "expected_error_c": 0.96,
       "method": "corrigé par la station",
       "raw_nwp": {
         "model": "icon_seamless",
-        "temp_avg": 2.3,
-        "temp_min": 0.2,
-        "temp_max": 5.1
+        "temp_avg": 2.2,
+        "temp_min": 0.1,
+        "temp_max": 5.2
       },
       "periods": {
         "p1": {
@@ -92,8 +92,8 @@
       "day_number": 2,
       "day_label": "Après-demain",
       "temperature": {
-        "predicted": 1.9,
-        "min_estimate": 0.4,
+        "predicted": 1.8,
+        "min_estimate": 0.2,
         "max_estimate": 3.5
       },
       "rain": {
@@ -112,17 +112,17 @@
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": 1.4,
+          "temp_estimate": 1.3,
           "rain_risk": "low"
         },
         "p2": {
           "name": "Après-midi (12h-20h)",
-          "temp_estimate": 2.0,
+          "temp_estimate": 1.9,
           "rain_risk": "low"
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 2.3,
+          "temp_estimate": 2.2,
           "rain_risk": "low"
         }
       }
