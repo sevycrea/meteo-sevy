@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:46:08+01:00",
+  "generated_at": "2026-12-03T22:01:34+01:00",
   "model_version": "2026-12-03T03:01:35+01:00",
   "model_type": "mos_station_correction",
   "training_days": 481,
@@ -40,7 +40,7 @@
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 1.9,
+          "temp_estimate": 1.8,
           "rain_risk": "low"
         }
       }
@@ -71,7 +71,7 @@
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": 0.4,
+          "temp_estimate": 0.5,
           "rain_risk": "low"
         },
         "p2": {
@@ -81,7 +81,7 @@
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 0.9,
+          "temp_estimate": 1.0,
           "rain_risk": "low"
         }
       }
