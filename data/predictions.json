@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:46:01+01:00",
+  "generated_at": "2026-12-04T22:01:34+01:00",
   "model_version": "2026-12-04T04:47:54+01:00",
   "model_type": "mos_station_correction",
   "training_days": 482,
@@ -40,7 +40,7 @@
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 1.1,
+          "temp_estimate": 1.0,
           "rain_risk": "low"
         }
       }
@@ -64,14 +64,14 @@
       "method": "corrigé par la station",
       "raw_nwp": {
         "model": "icon_seamless",
-        "temp_avg": 0.7,
-        "temp_min": -0.3,
+        "temp_avg": 0.8,
+        "temp_min": -0.2,
         "temp_max": 2.3
       },
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": 0.4,
+          "temp_estimate": 0.3,
           "rain_risk": "low"
         },
         "p2": {
