@@ -7950,5 +7950,22 @@
   "pressure_avg": 1019.7,
   "pressure_max": 1021,
   "obs_count": 269
+ },
+ "2026-12-03": {
+  "temp_min": 0.5,
+  "temp_avg": 2.1,
+  "temp_max": 2.9,
+  "hum_min": 92.8,
+  "hum_avg": 96.7,
+  "hum_max": 99,
+  "wind_min": 0,
+  "wind_avg": 0.8,
+  "wind_max": 4.4,
+  "gust_max": 10,
+  "rain": 0,
+  "pressure_min": 1021,
+  "pressure_avg": 1022.9,
+  "pressure_max": 1024,
+  "obs_count": 268
  }
 }
