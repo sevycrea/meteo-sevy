@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:46:02+01:00",
+  "generated_at": "2026-12-05T02:01:29+01:00",
   "model_version": "2026-12-04T04:47:54+01:00",
   "model_type": "mos_station_correction",
   "training_days": 482,
@@ -25,7 +25,7 @@
         "model": "icon_seamless",
         "temp_avg": 0.7,
         "temp_min": -0.3,
-        "temp_max": 2.3
+        "temp_max": 2.2
       },
       "periods": {
         "p1": {
@@ -81,7 +81,7 @@
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": -0.0,
+          "temp_estimate": 0.0,
           "rain_risk": "low"
         }
       }
