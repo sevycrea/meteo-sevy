@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:45:57+01:00",
+  "generated_at": "2026-12-05T16:01:31+01:00",
   "model_version": "2026-12-05T12:24:14+01:00",
   "model_type": "mos_station_correction",
   "training_days": 483,
@@ -11,7 +11,7 @@
       "day_label": "Aujourd'hui",
       "temperature": {
         "predicted": 1.0,
-        "min_estimate": -0.2,
+        "min_estimate": -0.1,
         "max_estimate": 2.0
       },
       "rain": {
@@ -25,17 +25,17 @@
         "model": "icon_seamless",
         "temp_avg": 0.2,
         "temp_min": -0.3,
-        "temp_max": 0.6
+        "temp_max": 0.5
       },
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": 0.6,
+          "temp_estimate": 0.7,
           "rain_risk": "low"
         },
         "p2": {
           "name": "Après-midi (12h-20h)",
-          "temp_estimate": 1.5,
+          "temp_estimate": 1.4,
           "rain_risk": "low"
         },
         "p3": {
@@ -51,7 +51,7 @@
       "day_number": 1,
       "day_label": "Demain",
       "temperature": {
-        "predicted": 0.1,
+        "predicted": 0.0,
         "min_estimate": -0.7,
         "max_estimate": 1.3
       },
@@ -65,8 +65,8 @@
       "raw_nwp": {
         "model": "icon_seamless",
         "temp_avg": -0.6,
-        "temp_min": -1.4,
-        "temp_max": 0.6
+        "temp_min": -1.5,
+        "temp_max": 0.7
       },
       "periods": {
         "p1": {
