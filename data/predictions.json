@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:46:00+01:00",
+  "generated_at": "2026-12-06T18:01:36+01:00",
   "model_version": "2026-12-06T12:15:39+01:00",
   "model_type": "mos_station_correction",
   "training_days": 484,
@@ -25,7 +25,7 @@
         "model": "icon_seamless",
         "temp_avg": -0.9,
         "temp_min": -1.4,
-        "temp_max": -0.4
+        "temp_max": -0.5
       },
       "periods": {
         "p1": {
@@ -64,7 +64,7 @@
       "method": "corrigé par la station",
       "raw_nwp": {
         "model": "icon_seamless",
-        "temp_avg": -0.7,
+        "temp_avg": -0.6,
         "temp_min": -1.8,
         "temp_max": 1.0
       },
