@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:46:04+01:00",
+  "generated_at": "2026-12-06T19:01:32+01:00",
   "model_version": "2026-12-06T12:15:39+01:00",
   "model_type": "mos_station_correction",
   "training_days": 484,
@@ -51,7 +51,7 @@
       "day_number": 1,
       "day_label": "Demain",
       "temperature": {
-        "predicted": 0.0,
+        "predicted": 0.1,
         "min_estimate": -1.0,
         "max_estimate": 1.6
       },
@@ -81,7 +81,7 @@
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": -0.3,
+          "temp_estimate": -0.2,
           "rain_risk": "low"
         }
       }
