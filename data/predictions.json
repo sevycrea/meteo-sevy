@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:01:33+01:00",
+  "generated_at": "2026-12-06T21:16:05+01:00",
   "model_version": "2026-12-06T12:15:39+01:00",
   "model_type": "mos_station_correction",
   "training_days": 484,
@@ -71,7 +71,7 @@
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": -0.4,
+          "temp_estimate": -0.5,
           "rain_risk": "low"
         },
         "p2": {
