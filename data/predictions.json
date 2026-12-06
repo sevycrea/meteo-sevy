@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:01:23+01:00",
+  "generated_at": "2026-12-06T09:16:00+01:00",
   "model_version": "2026-12-06T03:01:32+01:00",
   "model_type": "mos_station_correction",
   "training_days": 484,
@@ -10,7 +10,7 @@
       "day_number": 0,
       "day_label": "Aujourd'hui",
       "temperature": {
-        "predicted": -0.0,
+        "predicted": 0.0,
         "min_estimate": -0.9,
         "max_estimate": 1.5
       },
@@ -117,7 +117,7 @@
         },
         "p2": {
           "name": "Après-midi (12h-20h)",
-          "temp_estimate": 1.1,
+          "temp_estimate": 1.0,
           "rain_risk": "low"
         },
         "p3": {
