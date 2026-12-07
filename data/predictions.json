@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T05:46:00+01:00",
+  "generated_at": "2026-12-07T06:01:32+01:00",
   "model_version": "2026-12-07T03:01:27+01:00",
   "model_type": "mos_station_correction",
   "training_days": 485,
@@ -40,7 +40,7 @@
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": -0.3,
+          "temp_estimate": -0.4,
           "rain_risk": "low"
         }
       }
@@ -51,7 +51,7 @@
       "day_number": 1,
       "day_label": "Demain",
       "temperature": {
-        "predicted": -0.6,
+        "predicted": -0.5,
         "min_estimate": -1.8,
         "max_estimate": 1.0
       },
@@ -64,14 +64,14 @@
       "method": "corrigé par la station",
       "raw_nwp": {
         "model": "icon_seamless",
-        "temp_avg": -1.0,
+        "temp_avg": -0.9,
         "temp_min": -2.3,
         "temp_max": 0.7
       },
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": -1.2,
+          "temp_estimate": -1.1,
           "rain_risk": "low"
         },
         "p2": {
