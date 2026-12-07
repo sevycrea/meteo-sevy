@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:46:04+01:00",
+  "generated_at": "2026-12-07T12:01:32+01:00",
   "model_version": "2026-12-07T03:01:27+01:00",
   "model_type": "mos_station_correction",
   "training_days": 485,
@@ -12,7 +12,7 @@
       "temperature": {
         "predicted": -0.1,
         "min_estimate": -1.4,
-        "max_estimate": 1.4
+        "max_estimate": 1.3
       },
       "rain": {
         "will_rain": false,
@@ -25,7 +25,7 @@
         "model": "icon_seamless",
         "temp_avg": -0.8,
         "temp_min": -1.8,
-        "temp_max": 0.4
+        "temp_max": 0.3
       },
       "periods": {
         "p1": {
@@ -40,7 +40,7 @@
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": -0.4,
+          "temp_estimate": -0.3,
           "rain_risk": "low"
         }
       }
@@ -52,7 +52,7 @@
       "day_label": "Demain",
       "temperature": {
         "predicted": -0.3,
-        "min_estimate": -1.4,
+        "min_estimate": -1.3,
         "max_estimate": 1.3
       },
       "rain": {
@@ -65,7 +65,7 @@
       "raw_nwp": {
         "model": "icon_seamless",
         "temp_avg": -0.8,
-        "temp_min": -2.0,
+        "temp_min": -1.9,
         "temp_max": 0.9
       },
       "periods": {
