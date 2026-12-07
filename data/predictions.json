@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T05:01:38+01:00",
+  "generated_at": "2026-12-07T05:16:09+01:00",
   "model_version": "2026-12-07T03:01:27+01:00",
   "model_type": "mos_station_correction",
   "training_days": 485,
@@ -12,7 +12,7 @@
       "temperature": {
         "predicted": 0.1,
         "min_estimate": -1.5,
-        "max_estimate": 1.8
+        "max_estimate": 1.7
       },
       "rain": {
         "will_rain": false,
@@ -24,13 +24,13 @@
       "raw_nwp": {
         "model": "icon_seamless",
         "temp_avg": -0.5,
-        "temp_min": -1.8,
-        "temp_max": 1.0
+        "temp_min": -2.0,
+        "temp_max": 0.9
       },
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": -0.4,
+          "temp_estimate": -0.2,
           "rain_risk": "low"
         },
         "p2": {
@@ -40,7 +40,7 @@
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": -0.4,
+          "temp_estimate": -0.3,
           "rain_risk": "low"
         }
       }
@@ -52,7 +52,7 @@
       "day_label": "Demain",
       "temperature": {
         "predicted": -0.5,
-        "min_estimate": -1.7,
+        "min_estimate": -1.8,
         "max_estimate": 1.2
       },
       "rain": {
@@ -64,24 +64,24 @@
       "method": "corrigé par la station",
       "raw_nwp": {
         "model": "icon_seamless",
-        "temp_avg": -0.7,
-        "temp_min": -2.0,
+        "temp_avg": -0.8,
+        "temp_min": -2.3,
         "temp_max": 1.1
       },
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": -1.3,
+          "temp_estimate": -1.2,
           "rain_risk": "low"
         },
         "p2": {
           "name": "Après-midi (12h-20h)",
-          "temp_estimate": 0.6,
+          "temp_estimate": 0.7,
           "rain_risk": "low"
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": -0.8,
+          "temp_estimate": -0.9,
           "rain_risk": "low"
         }
       }
