@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:15:57+01:00",
+  "generated_at": "2026-12-08T06:31:19+01:00",
   "model_version": "2026-12-08T03:01:29+01:00",
   "model_type": "mos_station_correction",
   "training_days": 486,
@@ -10,7 +10,7 @@
       "day_number": 0,
       "day_label": "Aujourd'hui",
       "temperature": {
-        "predicted": -0.3,
+        "predicted": -0.4,
         "min_estimate": -1.7,
         "max_estimate": 1.9
       },
@@ -23,7 +23,7 @@
       "method": "corrigé par la station",
       "raw_nwp": {
         "model": "icon_seamless",
-        "temp_avg": -0.6,
+        "temp_avg": -0.7,
         "temp_min": -1.8,
         "temp_max": 1.4
       },
@@ -35,7 +35,7 @@
         },
         "p2": {
           "name": "Après-midi (12h-20h)",
-          "temp_estimate": 1.1,
+          "temp_estimate": 1.0,
           "rain_risk": "low"
         },
         "p3": {
@@ -51,22 +51,22 @@
       "day_number": 1,
       "day_label": "Demain",
       "temperature": {
-        "predicted": 0.3,
-        "min_estimate": -1.6,
-        "max_estimate": 2.5
+        "predicted": 0.1,
+        "min_estimate": -1.7,
+        "max_estimate": 2.7
       },
       "rain": {
         "will_rain": true,
-        "probability": 78
+        "probability": 79
       },
       "confidence": 89,
       "expected_error_c": 0.97,
       "method": "corrigé par la station",
       "raw_nwp": {
         "model": "icon_seamless",
-        "temp_avg": 0.4,
+        "temp_avg": 0.3,
         "temp_min": -2.7,
-        "temp_max": 3.8
+        "temp_max": 4.3
       },
       "periods": {
         "p1": {
@@ -76,7 +76,7 @@
         },
         "p2": {
           "name": "Après-midi (12h-20h)",
-          "temp_estimate": 1.2,
+          "temp_estimate": 1.1,
           "rain_risk": "high"
         },
         "p3": {
@@ -93,7 +93,7 @@
       "day_label": "Après-demain",
       "temperature": {
         "predicted": 5.0,
-        "min_estimate": 4.1,
+        "min_estimate": 4.2,
         "max_estimate": 5.8
       },
       "rain": {
@@ -105,14 +105,14 @@
       "method": "corrigé par la station",
       "raw_nwp": {
         "model": "icon_seamless",
-        "temp_avg": 5.5,
-        "temp_min": 3.9,
+        "temp_avg": 5.6,
+        "temp_min": 4.2,
         "temp_max": 6.9
       },
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": 4.5,
+          "temp_estimate": 4.4,
           "rain_risk": "high"
         },
         "p2": {
@@ -122,7 +122,7 @@
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 4.9,
+          "temp_estimate": 5.0,
           "rain_risk": "high"
         }
       }
