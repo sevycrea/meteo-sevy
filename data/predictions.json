@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:16:03+01:00",
+  "generated_at": "2026-12-08T08:24:38+01:00",
   "model_version": "2026-12-08T03:01:29+01:00",
   "model_type": "mos_station_correction",
   "training_days": 486,
@@ -57,7 +57,7 @@
       },
       "rain": {
         "will_rain": true,
-        "probability": 80
+        "probability": 83
       },
       "confidence": 89,
       "expected_error_c": 0.97,
