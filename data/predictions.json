@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:46:04+01:00",
+  "generated_at": "2026-12-09T20:01:53+01:00",
   "model_version": "2026-12-09T16:49:18+01:00",
   "model_type": "mos_station_correction",
   "training_days": 487,
@@ -12,7 +12,7 @@
       "temperature": {
         "predicted": 1.4,
         "min_estimate": -0.5,
-        "max_estimate": 4.2
+        "max_estimate": 4.1
       },
       "rain": {
         "will_rain": true,
@@ -35,7 +35,7 @@
         },
         "p2": {
           "name": "Après-midi (12h-20h)",
-          "temp_estimate": 2.5,
+          "temp_estimate": 2.4,
           "rain_risk": "high"
         },
         "p3": {
@@ -53,7 +53,7 @@
       "temperature": {
         "predicted": 5.9,
         "min_estimate": 4.7,
-        "max_estimate": 6.5
+        "max_estimate": 6.6
       },
       "rain": {
         "will_rain": true,
@@ -98,7 +98,7 @@
       },
       "rain": {
         "will_rain": true,
-        "probability": 55
+        "probability": 61
       },
       "confidence": 86,
       "expected_error_c": 1.08,
@@ -113,17 +113,17 @@
         "p1": {
           "name": "Matin (04h-12h)",
           "temp_estimate": 5.8,
-          "rain_risk": "medium"
+          "rain_risk": "high"
         },
         "p2": {
           "name": "Après-midi (12h-20h)",
           "temp_estimate": 5.6,
-          "rain_risk": "medium"
+          "rain_risk": "high"
         },
         "p3": {
           "name": "Nuit (20h-04h)",
           "temp_estimate": 5.0,
-          "rain_risk": "medium"
+          "rain_risk": "high"
         }
       }
     }
