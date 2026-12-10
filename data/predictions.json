@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:46:11+01:00",
+  "generated_at": "2026-12-10T14:01:40+01:00",
   "model_version": "2026-12-10T03:01:32+01:00",
   "model_type": "mos_station_correction",
   "training_days": 488,
@@ -11,7 +11,7 @@
       "day_label": "Aujourd'hui",
       "temperature": {
         "predicted": 6.0,
-        "min_estimate": 4.5,
+        "min_estimate": 4.4,
         "max_estimate": 7.3
       },
       "rain": {
@@ -25,7 +25,7 @@
         "model": "icon_seamless",
         "temp_avg": 6.0,
         "temp_min": 4.3,
-        "temp_max": 7.4
+        "temp_max": 7.5
       },
       "periods": {
         "p1": {
