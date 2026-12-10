@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T03:02:04+01:00",
-  "model_version": "2026-12-09T16:49:18+01:00",
+  "generated_at": "2026-12-10T03:16:05+01:00",
+  "model_version": "2026-12-10T03:01:32+01:00",
   "model_type": "mos_station_correction",
-  "training_days": 487,
+  "training_days": 488,
   "forecasts": [
     {
       "date": "2026-12-10",
@@ -11,8 +11,8 @@
       "day_label": "Aujourd'hui",
       "temperature": {
         "predicted": 6.2,
-        "min_estimate": 4.5,
-        "max_estimate": 7.5
+        "min_estimate": 4.6,
+        "max_estimate": 7.4
       },
       "rain": {
         "will_rain": true,
@@ -51,16 +51,16 @@
       "day_number": 1,
       "day_label": "Demain",
       "temperature": {
-        "predicted": 6.6,
-        "min_estimate": 4.2,
-        "max_estimate": 7.2
+        "predicted": 6.7,
+        "min_estimate": 4.3,
+        "max_estimate": 7.3
       },
       "rain": {
         "will_rain": true,
-        "probability": 84
+        "probability": 85
       },
       "confidence": 89,
-      "expected_error_c": 0.96,
+      "expected_error_c": 0.97,
       "method": "corrigé par la station",
       "raw_nwp": {
         "model": "icon_seamless",
@@ -71,7 +71,7 @@
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": 6.5,
+          "temp_estimate": 6.6,
           "rain_risk": "high"
         },
         "p2": {
@@ -81,7 +81,7 @@
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 5.8,
+          "temp_estimate": 5.9,
           "rain_risk": "high"
         }
       }
@@ -98,7 +98,7 @@
       },
       "rain": {
         "will_rain": false,
-        "probability": 6
+        "probability": 7
       },
       "confidence": 86,
       "expected_error_c": 1.08,
@@ -112,7 +112,7 @@
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": 0.2,
+          "temp_estimate": 0.3,
           "rain_risk": "low"
         },
         "p2": {
