@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:31:22+01:00",
+  "generated_at": "2026-12-11T10:46:05+01:00",
   "model_version": "2026-12-11T03:01:48+01:00",
   "model_type": "mos_station_correction",
   "training_days": 489,
@@ -92,22 +92,22 @@
       "day_number": 2,
       "day_label": "Après-demain",
       "temperature": {
-        "predicted": 4.0,
+        "predicted": 3.9,
         "min_estimate": 0.9,
-        "max_estimate": 5.4
+        "max_estimate": 5.6
       },
       "rain": {
         "will_rain": true,
-        "probability": 82
+        "probability": 83
       },
       "confidence": 86,
       "expected_error_c": 1.08,
       "method": "corrigé par la station",
       "raw_nwp": {
         "model": "icon_seamless",
-        "temp_avg": 3.5,
+        "temp_avg": 3.6,
         "temp_min": -0.3,
-        "temp_max": 5.6
+        "temp_max": 6.2
       },
       "periods": {
         "p1": {
@@ -117,7 +117,7 @@
         },
         "p2": {
           "name": "Après-midi (12h-20h)",
-          "temp_estimate": 5.2,
+          "temp_estimate": 5.1,
           "rain_risk": "high"
         },
         "p3": {
