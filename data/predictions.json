@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:46:03+01:00",
+  "generated_at": "2026-12-11T13:01:37+01:00",
   "model_version": "2026-12-11T03:01:48+01:00",
   "model_type": "mos_station_correction",
   "training_days": 489,
@@ -10,13 +10,13 @@
       "day_number": 0,
       "day_label": "Aujourd'hui",
       "temperature": {
-        "predicted": 6.2,
-        "min_estimate": 2.8,
-        "max_estimate": 7.7
+        "predicted": 6.4,
+        "min_estimate": 3.1,
+        "max_estimate": 7.4
       },
       "rain": {
         "will_rain": true,
-        "probability": 70
+        "probability": 69
       },
       "confidence": 96,
       "expected_error_c": 0.73,
@@ -24,23 +24,23 @@
       "raw_nwp": {
         "model": "icon_seamless",
         "temp_avg": 5.9,
-        "temp_min": 2.0,
-        "temp_max": 7.9
+        "temp_min": 2.1,
+        "temp_max": 7.5
       },
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": 6.5,
+          "temp_estimate": 6.7,
           "rain_risk": "high"
         },
         "p2": {
           "name": "Après-midi (12h-20h)",
-          "temp_estimate": 6.3,
+          "temp_estimate": 6.4,
           "rain_risk": "high"
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 5.2,
+          "temp_estimate": 5.4,
           "rain_risk": "high"
         }
       }
@@ -71,7 +71,7 @@
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": 0.5,
+          "temp_estimate": 0.4,
           "rain_risk": "low"
         },
         "p2": {
@@ -81,7 +81,7 @@
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 0.7,
+          "temp_estimate": 0.6,
           "rain_risk": "low"
         }
       }
