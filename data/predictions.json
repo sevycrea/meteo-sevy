@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T17:46:04+01:00",
+  "generated_at": "2026-12-11T18:01:40+01:00",
   "model_version": "2026-12-11T03:01:48+01:00",
   "model_type": "mos_station_correction",
   "training_days": 489,
@@ -11,12 +11,12 @@
       "day_label": "Aujourd'hui",
       "temperature": {
         "predicted": 6.5,
-        "min_estimate": 3.2,
+        "min_estimate": 3.3,
         "max_estimate": 7.6
       },
       "rain": {
         "will_rain": true,
-        "probability": 77
+        "probability": 75
       },
       "confidence": 96,
       "expected_error_c": 0.73,
@@ -24,7 +24,7 @@
       "raw_nwp": {
         "model": "icon_seamless",
         "temp_avg": 6.1,
-        "temp_min": 2.3,
+        "temp_min": 2.5,
         "temp_max": 7.5
       },
       "periods": {
@@ -64,9 +64,9 @@
       "method": "corrigé par la station",
       "raw_nwp": {
         "model": "icon_seamless",
-        "temp_avg": 1.5,
+        "temp_avg": 1.6,
         "temp_min": 0.1,
-        "temp_max": 4.6
+        "temp_max": 4.7
       },
       "periods": {
         "p1": {
