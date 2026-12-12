@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:01:31+01:00",
+  "generated_at": "2026-12-12T09:16:00+01:00",
   "model_version": "2026-12-12T03:01:27+01:00",
   "model_type": "mos_station_correction",
   "training_days": 490,
@@ -12,7 +12,7 @@
       "temperature": {
         "predicted": 1.4,
         "min_estimate": -0.8,
-        "max_estimate": 4.2
+        "max_estimate": 4.3
       },
       "rain": {
         "will_rain": false,
@@ -30,7 +30,7 @@
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": 0.0,
+          "temp_estimate": -0.0,
           "rain_risk": "low"
         },
         "p2": {
@@ -57,7 +57,7 @@
       },
       "rain": {
         "will_rain": true,
-        "probability": 79
+        "probability": 74
       },
       "confidence": 89,
       "expected_error_c": 0.97,
@@ -98,7 +98,7 @@
       },
       "rain": {
         "will_rain": false,
-        "probability": 16
+        "probability": 14
       },
       "confidence": 86,
       "expected_error_c": 1.08,
