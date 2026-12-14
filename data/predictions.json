@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:16:05+01:00",
+  "generated_at": "2026-12-14T18:31:32+01:00",
   "model_version": "2026-12-14T03:01:42+01:00",
   "model_type": "mos_station_correction",
   "training_days": 492,
@@ -52,7 +52,7 @@
       "day_label": "Demain",
       "temperature": {
         "predicted": 5.1,
-        "min_estimate": 2.8,
+        "min_estimate": 3.0,
         "max_estimate": 8.0
       },
       "rain": {
@@ -64,14 +64,14 @@
       "method": "corrigé par la station",
       "raw_nwp": {
         "model": "icon_seamless",
-        "temp_avg": 5.5,
-        "temp_min": 2.9,
+        "temp_avg": 5.6,
+        "temp_min": 3.3,
         "temp_max": 8.6
       },
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": 4.6,
+          "temp_estimate": 4.5,
           "rain_risk": "low"
         },
         "p2": {
@@ -81,7 +81,7 @@
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 4.1,
+          "temp_estimate": 4.2,
           "rain_risk": "low"
         }
       }
@@ -92,9 +92,9 @@
       "day_number": 2,
       "day_label": "Après-demain",
       "temperature": {
-        "predicted": 3.5,
+        "predicted": 3.7,
         "min_estimate": 1.8,
-        "max_estimate": 7.6
+        "max_estimate": 7.5
       },
       "rain": {
         "will_rain": false,
@@ -107,22 +107,22 @@
         "model": "icon_seamless",
         "temp_avg": 4.3,
         "temp_min": 1.6,
-        "temp_max": 9.4
+        "temp_max": 9.0
       },
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": 2.3,
+          "temp_estimate": 2.4,
           "rain_risk": "low"
         },
         "p2": {
           "name": "Après-midi (12h-20h)",
-          "temp_estimate": 6.1,
+          "temp_estimate": 6.2,
           "rain_risk": "low"
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 3.0,
+          "temp_estimate": 3.2,
           "rain_risk": "low"
         }
       }
