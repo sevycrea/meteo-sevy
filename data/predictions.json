@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T08:32:44+01:00",
+  "generated_at": "2026-12-14T08:46:12+01:00",
   "model_version": "2026-12-14T03:01:42+01:00",
   "model_type": "mos_station_correction",
   "training_days": 492,
@@ -10,13 +10,13 @@
       "day_number": 0,
       "day_label": "Aujourd'hui",
       "temperature": {
-        "predicted": 6.6,
+        "predicted": 6.5,
         "min_estimate": 4.5,
         "max_estimate": 8.8
       },
       "rain": {
         "will_rain": false,
-        "probability": 6
+        "probability": 7
       },
       "confidence": 96,
       "expected_error_c": 0.74,
@@ -40,7 +40,7 @@
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 6.1,
+          "temp_estimate": 6.0,
           "rain_risk": "low"
         }
       }
