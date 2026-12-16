@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T03:01:35+01:00",
-  "model_version": "2026-12-15T23:28:46+01:00",
+  "generated_at": "2026-12-16T03:16:05+01:00",
+  "model_version": "2026-12-16T03:03:44+01:00",
   "model_type": "mos_station_correction",
-  "training_days": 493,
+  "training_days": 494,
   "forecasts": [
     {
       "date": "2026-12-16",
@@ -12,13 +12,13 @@
       "temperature": {
         "predicted": 4.8,
         "min_estimate": 1.9,
-        "max_estimate": 9.6
+        "max_estimate": 9.7
       },
       "rain": {
         "will_rain": false,
         "probability": 2
       },
-      "confidence": 96,
+      "confidence": 95,
       "expected_error_c": 0.74,
       "method": "corrigé par la station",
       "raw_nwp": {
@@ -35,12 +35,12 @@
         },
         "p2": {
           "name": "Après-midi (12h-20h)",
-          "temp_estimate": 7.9,
+          "temp_estimate": 8.0,
           "rain_risk": "low"
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 3.5,
+          "temp_estimate": 3.6,
           "rain_risk": "low"
         }
       }
@@ -92,16 +92,16 @@
       "day_number": 2,
       "day_label": "Après-demain",
       "temperature": {
-        "predicted": 4.7,
-        "min_estimate": 2.9,
-        "max_estimate": 7.0
+        "predicted": 4.8,
+        "min_estimate": 3.0,
+        "max_estimate": 7.1
       },
       "rain": {
         "will_rain": false,
-        "probability": 7
+        "probability": 6
       },
       "confidence": 86,
-      "expected_error_c": 1.08,
+      "expected_error_c": 1.09,
       "method": "corrigé par la station",
       "raw_nwp": {
         "model": "icon_seamless",
@@ -117,12 +117,12 @@
         },
         "p2": {
           "name": "Après-midi (12h-20h)",
-          "temp_estimate": 6.4,
+          "temp_estimate": 6.5,
           "rain_risk": "low"
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 4.2,
+          "temp_estimate": 4.3,
           "rain_risk": "low"
         }
       }
