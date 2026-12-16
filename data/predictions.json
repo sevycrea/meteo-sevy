@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:01:38+01:00",
+  "generated_at": "2026-12-16T22:16:05+01:00",
   "model_version": "2026-12-16T14:54:41+01:00",
   "model_type": "mos_station_correction",
   "training_days": 494,
@@ -52,7 +52,7 @@
       "day_label": "Demain",
       "temperature": {
         "predicted": 4.1,
-        "min_estimate": 1.7,
+        "min_estimate": 1.8,
         "max_estimate": 7.1
       },
       "rain": {
@@ -71,17 +71,17 @@
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": 3.2,
+          "temp_estimate": 3.3,
           "rain_risk": "low"
         },
         "p2": {
           "name": "Après-midi (12h-20h)",
-          "temp_estimate": 6.1,
+          "temp_estimate": 6.2,
           "rain_risk": "low"
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 2.9,
+          "temp_estimate": 3.0,
           "rain_risk": "low"
         }
       }
@@ -92,13 +92,13 @@
       "day_number": 2,
       "day_label": "Après-demain",
       "temperature": {
-        "predicted": 4.1,
-        "min_estimate": 2.1,
-        "max_estimate": 6.5
+        "predicted": 3.8,
+        "min_estimate": 2.0,
+        "max_estimate": 5.9
       },
       "rain": {
         "will_rain": false,
-        "probability": 24
+        "probability": 40
       },
       "confidence": 86,
       "expected_error_c": 1.09,
@@ -112,18 +112,18 @@
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": 2.4,
-          "rain_risk": "low"
+          "temp_estimate": 2.3,
+          "rain_risk": "medium"
         },
         "p2": {
           "name": "Après-midi (12h-20h)",
-          "temp_estimate": 5.5,
-          "rain_risk": "low"
+          "temp_estimate": 5.0,
+          "rain_risk": "medium"
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 4.4,
-          "rain_risk": "low"
+          "temp_estimate": 4.1,
+          "rain_risk": "medium"
         }
       }
     }
