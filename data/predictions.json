@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:01:39+01:00",
+  "generated_at": "2026-12-17T08:16:06+01:00",
   "model_version": "2026-12-17T03:03:51+01:00",
   "model_type": "mos_station_correction",
   "training_days": 495,
@@ -51,38 +51,38 @@
       "day_number": 1,
       "day_label": "Demain",
       "temperature": {
-        "predicted": 3.7,
+        "predicted": 3.8,
         "min_estimate": 2.1,
-        "max_estimate": 5.5
+        "max_estimate": 5.4
       },
       "rain": {
         "will_rain": false,
-        "probability": 28
+        "probability": 44
       },
       "confidence": 89,
       "expected_error_c": 0.99,
       "method": "corrigé par la station",
       "raw_nwp": {
         "model": "icon_seamless",
-        "temp_avg": 3.9,
-        "temp_min": 1.3,
-        "temp_max": 6.8
+        "temp_avg": 4.1,
+        "temp_min": 1.4,
+        "temp_max": 6.7
       },
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
           "temp_estimate": 2.5,
-          "rain_risk": "low"
+          "rain_risk": "medium"
         },
         "p2": {
           "name": "Après-midi (12h-20h)",
-          "temp_estimate": 4.5,
-          "rain_risk": "low"
+          "temp_estimate": 4.7,
+          "rain_risk": "medium"
         },
         "p3": {
           "name": "Nuit (20h-04h)",
           "temp_estimate": 4.2,
-          "rain_risk": "low"
+          "rain_risk": "medium"
         }
       }
     },
@@ -92,7 +92,7 @@
       "day_number": 2,
       "day_label": "Après-demain",
       "temperature": {
-        "predicted": 5.4,
+        "predicted": 5.5,
         "min_estimate": 4.3,
         "max_estimate": 6.7
       },
@@ -105,7 +105,7 @@
       "method": "corrigé par la station",
       "raw_nwp": {
         "model": "icon_seamless",
-        "temp_avg": 6.7,
+        "temp_avg": 6.8,
         "temp_min": 5.3,
         "temp_max": 8.2
       },
@@ -122,7 +122,7 @@
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 5.2,
+          "temp_estimate": 5.4,
           "rain_risk": "high"
         }
       }
