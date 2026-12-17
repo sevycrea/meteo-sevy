@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:31:16+01:00",
+  "generated_at": "2026-12-17T02:46:06+01:00",
   "model_version": "2026-12-16T14:54:41+01:00",
   "model_type": "mos_station_correction",
   "training_days": 494,
@@ -10,9 +10,9 @@
       "day_number": 0,
       "day_label": "Aujourd'hui",
       "temperature": {
-        "predicted": 3.8,
-        "min_estimate": 1.5,
-        "max_estimate": 7.1
+        "predicted": 3.6,
+        "min_estimate": 1.4,
+        "max_estimate": 6.9
       },
       "rain": {
         "will_rain": false,
@@ -23,19 +23,19 @@
       "method": "corrigé par la station",
       "raw_nwp": {
         "model": "icon_seamless",
-        "temp_avg": 2.8,
-        "temp_min": 0.7,
-        "temp_max": 6.1
+        "temp_avg": 2.6,
+        "temp_min": 0.4,
+        "temp_max": 5.9
       },
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": 2.6,
+          "temp_estimate": 2.4,
           "rain_risk": "low"
         },
         "p2": {
           "name": "Après-midi (12h-20h)",
-          "temp_estimate": 6.2,
+          "temp_estimate": 6.0,
           "rain_risk": "low"
         },
         "p3": {
