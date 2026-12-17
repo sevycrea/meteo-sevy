@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:46:05+01:00",
+  "generated_at": "2026-12-17T07:01:32+01:00",
   "model_version": "2026-12-17T03:03:51+01:00",
   "model_type": "mos_station_correction",
   "training_days": 495,
@@ -23,9 +23,9 @@
       "method": "corrigé par la station",
       "raw_nwp": {
         "model": "icon_seamless",
-        "temp_avg": 2.5,
+        "temp_avg": 2.6,
         "temp_min": 0.4,
-        "temp_max": 5.4
+        "temp_max": 5.5
       },
       "periods": {
         "p1": {
@@ -81,7 +81,7 @@
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 4.3,
+          "temp_estimate": 4.2,
           "rain_risk": "low"
         }
       }
