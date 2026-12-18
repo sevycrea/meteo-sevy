@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:16:07+01:00",
+  "generated_at": "2026-12-18T04:31:31+01:00",
   "model_version": "2026-12-18T03:01:47+01:00",
   "model_type": "mos_station_correction",
   "training_days": 496,
@@ -16,15 +16,15 @@
       },
       "rain": {
         "will_rain": false,
-        "probability": 23
+        "probability": 27
       },
       "confidence": 95,
       "expected_error_c": 0.74,
       "method": "corrigé par la station",
       "raw_nwp": {
         "model": "icon_seamless",
-        "temp_avg": 3.8,
-        "temp_min": 1.6,
+        "temp_avg": 3.9,
+        "temp_min": 1.7,
         "temp_max": 7.2
       },
       "periods": {
@@ -35,7 +35,7 @@
         },
         "p2": {
           "name": "Après-midi (12h-20h)",
-          "temp_estimate": 5.5,
+          "temp_estimate": 5.7,
           "rain_risk": "low"
         },
         "p3": {
@@ -64,14 +64,14 @@
       "method": "corrigé par la station",
       "raw_nwp": {
         "model": "icon_seamless",
-        "temp_avg": 6.4,
+        "temp_avg": 6.5,
         "temp_min": 4.5,
         "temp_max": 8.0
       },
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": 4.8,
+          "temp_estimate": 4.9,
           "rain_risk": "high"
         },
         "p2": {
@@ -81,7 +81,7 @@
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 5.3,
+          "temp_estimate": 5.4,
           "rain_risk": "high"
         }
       }
