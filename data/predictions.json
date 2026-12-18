@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T03:02:51+01:00",
-  "model_version": "2026-12-17T10:07:32+01:00",
+  "generated_at": "2026-12-18T03:16:05+01:00",
+  "model_version": "2026-12-18T03:01:47+01:00",
   "model_type": "mos_station_correction",
-  "training_days": 495,
+  "training_days": 496,
   "forecasts": [
     {
       "date": "2026-12-18",
@@ -11,7 +11,7 @@
       "day_label": "Aujourd'hui",
       "temperature": {
         "predicted": 4.1,
-        "min_estimate": 2.0,
+        "min_estimate": 2.1,
         "max_estimate": 7.4
       },
       "rain": {
@@ -59,7 +59,7 @@
         "will_rain": true,
         "probability": 99
       },
-      "confidence": 89,
+      "confidence": 88,
       "expected_error_c": 0.99,
       "method": "corrigé par la station",
       "raw_nwp": {
@@ -98,10 +98,10 @@
       },
       "rain": {
         "will_rain": false,
-        "probability": 45
+        "probability": 44
       },
       "confidence": 85,
-      "expected_error_c": 1.09,
+      "expected_error_c": 1.1,
       "method": "corrigé par la station",
       "raw_nwp": {
         "model": "icon_seamless",
