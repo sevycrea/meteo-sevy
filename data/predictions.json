@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:17:40+01:00",
+  "generated_at": "2026-12-18T01:31:15+01:00",
   "model_version": "2026-12-17T10:07:32+01:00",
   "model_type": "mos_station_correction",
   "training_days": 495,
@@ -53,7 +53,7 @@
       "temperature": {
         "predicted": 5.2,
         "min_estimate": 3.7,
-        "max_estimate": 6.1
+        "max_estimate": 6.2
       },
       "rain": {
         "will_rain": true,
