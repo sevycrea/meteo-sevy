@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T03:01:40+01:00",
-  "model_version": "2026-12-18T10:02:00+01:00",
+  "generated_at": "2026-12-19T03:16:08+01:00",
+  "model_version": "2026-12-19T03:03:58+01:00",
   "model_type": "mos_station_correction",
-  "training_days": 496,
+  "training_days": 497,
   "forecasts": [
     {
       "date": "2026-12-19",
@@ -51,13 +51,13 @@
       "day_number": 1,
       "day_label": "Demain",
       "temperature": {
-        "predicted": 5.3,
-        "min_estimate": 2.8,
-        "max_estimate": 6.5
+        "predicted": 5.4,
+        "min_estimate": 2.9,
+        "max_estimate": 6.6
       },
       "rain": {
         "will_rain": true,
-        "probability": 93
+        "probability": 96
       },
       "confidence": 88,
       "expected_error_c": 0.99,
@@ -71,17 +71,17 @@
       "periods": {
         "p1": {
           "name": "Matin (04h-12h)",
-          "temp_estimate": 3.7,
+          "temp_estimate": 3.9,
           "rain_risk": "high"
         },
         "p2": {
           "name": "Après-midi (12h-20h)",
-          "temp_estimate": 6.2,
+          "temp_estimate": 6.3,
           "rain_risk": "high"
         },
         "p3": {
           "name": "Nuit (20h-04h)",
-          "temp_estimate": 5.3,
+          "temp_estimate": 5.4,
           "rain_risk": "high"
         }
       }
@@ -92,13 +92,13 @@
       "day_number": 2,
       "day_label": "Après-demain",
       "temperature": {
-        "predicted": 5.0,
-        "min_estimate": 3.5,
+        "predicted": 5.1,
+        "min_estimate": 3.6,
         "max_estimate": 6.1
       },
       "rain": {
         "will_rain": true,
-        "probability": 85
+        "probability": 84
       },
       "confidence": 85,
       "expected_error_c": 1.1,
