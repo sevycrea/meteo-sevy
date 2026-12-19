@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:01:39+01:00",
+  "generated_at": "2026-12-19T14:16:13+01:00",
   "model_version": "2026-12-19T09:49:52+01:00",
   "model_type": "mos_station_correction",
   "training_days": 497,
@@ -52,12 +52,12 @@
       "day_label": "Demain",
       "temperature": {
         "predicted": 4.7,
-        "min_estimate": 3.1,
+        "min_estimate": 3.0,
         "max_estimate": 5.9
       },
       "rain": {
         "will_rain": true,
-        "probability": 93
+        "probability": 92
       },
       "confidence": 88,
       "expected_error_c": 0.99,
@@ -98,7 +98,7 @@
       },
       "rain": {
         "will_rain": true,
-        "probability": 60
+        "probability": 63
       },
       "confidence": 85,
       "expected_error_c": 1.1,
