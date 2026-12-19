@@ -915,23 +915,23 @@
   },
   "summary": {
     "0": {
-      "n_days": 23,
-      "mae_minmax_corrected": 1.22,
-      "mae_minmax_raw_icon": 1.07,
-      "rain_accuracy": 0.957
+      "n_days": 22,
+      "mae_minmax_corrected": 1.24,
+      "mae_minmax_raw_icon": 1.08,
+      "rain_accuracy": 1.0
     },
     "1": {
-      "n_days": 22,
-      "mae_minmax_corrected": 1.38,
-      "mae_minmax_raw_icon": 1.23,
-      "rain_accuracy": 0.955
+      "n_days": 21,
+      "mae_minmax_corrected": 1.42,
+      "mae_minmax_raw_icon": 1.25,
+      "rain_accuracy": 0.952
     },
     "2": {
-      "n_days": 21,
-      "mae_minmax_corrected": 1.43,
-      "mae_minmax_raw_icon": 1.39,
-      "rain_accuracy": 0.952
+      "n_days": 20,
+      "mae_minmax_corrected": 1.46,
+      "mae_minmax_raw_icon": 1.4,
+      "rain_accuracy": 0.95
     }
   },
-  "updated_at": "2026-12-19T01:46:12+01:00"
+  "updated_at": "2026-12-19T02:03:20+01:00"
 }
